@@ -1,4 +1,4 @@
-![InferKing — Bocchi playing guitar above the Tokyo skyline in pixel art](./assets/inferking.png)
+![InferKing — Bocchi playing guitar above the Tokyo skyline in pixel art](./assets/inferking.gif)
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg"><img src="./assets/intro-light.svg" alt="Hi, I'm Oleg!"></picture></h3>
 
